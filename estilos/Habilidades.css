@@ -1,0 +1,258 @@
+#habilidades {
+  max-height: 100vh;
+  overflow-y: auto;
+  padding-right: 10px;
+  scroll-behavior: smooth;
+}
+
+/* Evita que el resto tenga desplazamiento */
+body {
+  overflow: hidden;
+}
+
+/* ======== SECCIÓN HABILIDADES ======== */
+#habilidades {
+  width: 100%;
+  min-height: 100vh;
+  background: var(--fondo-claro, #fff);
+  color: #333;
+  padding: 60px 5%;
+  overflow-y: auto;
+  box-sizing: border-box;
+  transition: background 0.4s, color 0.4s;
+}
+
+body.dark-mode #habilidades {
+  background: #121212;
+  color: #eee;
+}
+
+.titulo-seccion {
+  text-align: center;
+  font-size: 2.4rem;
+  margin-bottom: 2rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.categoria {
+  margin-bottom: 4rem;
+}
+
+.categoria h3 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  border-left: 5px solid #d4a373;
+  padding-left: 10px;
+}
+
+.grid-habilidades {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.tarjeta {
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+body.dark-mode .tarjeta {
+  background: rgba(25, 25, 25, 0.9);
+  box-shadow: 0 4px 12px rgba(255, 255, 255, 0.05);
+}
+
+.tarjeta:hover {
+  transform: scale(1.05);
+}
+
+.img-box {
+  width: 100%;
+  height: 200px;
+  background-size: cover;
+  background-position: center;
+}
+
+.info {
+  padding: 20px;
+}
+
+.info h4 {
+  font-size: 1.3rem;
+  margin-bottom: 8px;
+  color: #d4a373;
+}
+
+.info p {
+  font-size: 0.95rem;
+  line-height: 1.5;
+  opacity: 0.85;
+}
+
+/* Scroll fino y personalizado */
+#habilidades::-webkit-scrollbar {
+  width: 8px;
+}
+
+#habilidades::-webkit-scrollbar-thumb {
+  background-color: #d4a373;
+  border-radius: 10px;
+}
+
+body.dark-mode #habilidades::-webkit-scrollbar-thumb {
+  background-color: #c5a56d;
+}
+/* ====== Animación suave de entrada ====== */
+.fade-up {
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeUp 0.8s ease forwards;
+}
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Espaciado y estilo de descripción */
+.intro-habilidades {
+  text-align: center;
+  margin-bottom: 3rem;
+  max-width: 800px;
+  margin-inline: auto;
+}
+
+.descripcion {
+  font-size: 1rem;
+  line-height: 1.6;
+  opacity: 0.9;
+  margin-bottom: 1rem;
+}
+
+body.dark-mode .descripcion {
+  color: #ddd;
+}
+
+/* ✨ Textura y relieve sutil en las tarjetas */
+.tarjeta {
+  background: rgba(255, 255, 255, 0.95);
+  background-image: radial-gradient(circle at top left, rgba(0,0,0,0.02) 1%, transparent 1%),
+                    radial-gradient(circle at bottom right, rgba(0,0,0,0.02) 1%, transparent 1%);
+  background-size: 6px 6px;
+  border: 1px solid rgba(0,0,0,0.05);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+}
+
+body.dark-mode .tarjeta {
+  background: rgba(25, 25, 25, 0.95);
+  background-image: radial-gradient(circle at top left, rgba(255,255,255,0.04) 1%, transparent 1%),
+                    radial-gradient(circle at bottom right, rgba(255,255,255,0.04) 1%, transparent 1%);
+  background-size: 6px 6px;
+  border: 1px solid rgba(255,255,255,0.05);
+  box-shadow: 0 4px 15px rgba(255, 255, 255, 0.05);
+}
+
+.grid-habilidades {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); /* más ancho mínimo */
+  gap: 25px;
+}
+/* 🔸 Animación: las tarjetas crecen y se desvanecen suavemente */
+.tarjeta {
+  transform: scale(0.9);
+  opacity: 0;
+  transition: transform 0.6s ease, opacity 0.6s ease;
+  display: flex;
+  flex-direction: column;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  background: rgba(255, 255, 255, 0.95);
+}
+
+.tarjeta.animar-tarjeta {
+  transform: scale(1);
+  opacity: 1;
+}
+/* 🔹 Efecto hover de crecimiento con brillo sutil */
+.tarjeta {
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+/* 🌓 Adaptación al modo oscuro */
+body.dark-mode .tarjeta {
+  background: rgba(25, 25, 25, 0.9);
+  box-shadow: 0 4px 12px rgba(255, 255, 255, 0.05);
+}
+
+/* ✨ Efecto cuando se pasa el mouse */
+.tarjeta:hover {
+  transform: scale(1.05);
+  
+}
+
+/* ✨ Brillo por categoría */
+.categoria:nth-of-type(1) .tarjeta:hover {
+  /* Panadería → dorado */
+  box-shadow: 0 0 25px rgba(212, 163, 115, 0.4);
+}
+
+.categoria:nth-of-type(2) .tarjeta:hover {
+  /* Pastas → rojo cálido suave */
+  box-shadow: 0 0 25px rgba(220, 90, 90, 0.35);
+}
+
+.categoria:nth-of-type(3) .tarjeta:hover {
+  /* Repostería → rosado suave */
+  box-shadow: 0 0 25px rgba(255, 140, 180, 0.35);
+}
+
+/* Imagen dentro también se ilumina levemente */
+.tarjeta:hover .img-box {
+  filter: brightness(1.15) saturate(1.1);
+  transition: filter 0.4s ease;
+}
+
+/* 🔹 Efecto hover de crecimiento con brillo sutil */
+.tarjeta:hover {
+  transform: scale(1.05);
+}
+
+/* ✨ Brillo por categoría en modo claro (más intenso) */
+body:not(.dark-mode) .categoria:nth-of-type(1) .tarjeta:hover {
+  /* Panadería → dorado más intenso */
+  box-shadow: 0 0 35px rgba(212, 163, 115, 0.7);
+}
+
+body:not(.dark-mode) .categoria:nth-of-type(2) .tarjeta:hover {
+  /* Pastas → rojo cálido más intenso */
+  box-shadow: 0 0 35px rgba(220, 90, 90, 0.65);
+}
+
+body:not(.dark-mode) .categoria:nth-of-type(3) .tarjeta:hover {
+  /* Repostería → rosado más intenso */
+  box-shadow: 0 0 35px rgba(255, 80, 160, 0.65);
+}
+
+/* Ajuste de imagen más ancha */
+.img-box {
+  width: 100%;
+  height: 250px; /* más alta para mantener proporción */
+  background-size: cover;
+  background-position: center;
+  flex-shrink: 0;
+}

@@ -1,0 +1,125 @@
+/* ----------------------- POSTERS ----------------------- */
+.poster {
+  position: relative;           /* para colocar overlay y texto encima */
+  background-size: cover;       /* imagen completa */
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 10px;          /* esquinas redondeadas */
+  width: 100%;
+  aspect-ratio: 16 / 9;         /* proporción */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Overlay oscuro que aparece al hacer hover */
+.poster::after {
+  content: "";
+  position: absolute;
+  inset: 0;                     /* cubre todo el poster */
+  background-color: rgba(0, 0, 0, 0); /* transparente al inicio */
+  border-radius: 10px;
+  transition: background-color 0.3s ease;
+}
+
+/* Texto de resumen centrado verticalmente y más oscuro */
+.poster::before {
+    position: absolute;
+    z-index: 2; /* asegurar que quede arriba del overlay */
+    top: 50%; /* centro vertical */
+    left: 50%; /* centro horizontal */
+    transform: translate(-50%, -50%);
+    color: #ffffff; /* letras blancas brillantes */
+    font-weight: 700; /* letras más fuertes */
+    text-align: center;
+    padding: 20px;
+    font-size: 1.1rem;
+    background: rgba(0, 0, 0, 0.75); /* fondo más oscuro */
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    border-radius: 10px;
+    max-width: 90%; /* evita que se salga del poster */
+}
+
+/* Mostrar el resumen al pasar el mouse */
+.poster:hover::before {
+    opacity: 1;
+}
+
+/* Texto de cada poster */
+.poster:nth-child(1)::before { content: " Diego Armando Maradona, uno de los futbolistas más icónicos de la historia, cuya vida estuvo llena de triunfos en la cancha y desafíos dentro y fuera de ella."; }
+.poster:nth-child(2)::before { content: "  La serie sigue a Ahsoka Tano, una joven Jedi entrenada por Anakin Skywalker, mientras enfrenta desafíos internos y externos."; }
+.poster:nth-child(3)::before { content: "En un mundo donde los autos tienen personalidad y vida propia, el joven y ambicioso Rayo McQueen debe aprender sobre la amistad, la humildad y el trabajo en equipo. "; }
+.poster:nth-child(4)::before { content: " A través de los distintos miembros y generaciones, se muestra cómo el amor, la pérdida y los lazos familiares moldean la identidad y las relaciones dentro del hogar."; }
+
+/* Portadas específicas */
+.poster:nth-child(1){ background-image: url('../imagenes/maradona.jpg'); }
+.poster:nth-child(2){ background-image: url('../imagenes/ashoka.jpg'); }
+.poster:nth-child(3){ background-image: url('../imagenes/cars.jpg'); }
+.poster:nth-child(4){ background-image: url('../imagenes/casa.jpg'); }
+
+/* ----------------------- SECCION SERIES ----------------------- */
+#series {
+  height: calc(100vh - 90px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  margin: 0;
+}
+
+/* Contenedor principal */
+#cajapadre {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  height: 100%; 
+  width: 100%;
+  gap: 10px;
+  padding: 20px;
+}
+
+main {
+  margin-top: 90px; 
+  height: calc(100vh - 90px);
+}
+
+/* ----------------------- SERIES FAVORITAS ----------------------- */
+#series-favoritas {
+  padding-top: 70px;
+  height: calc(100vh - 70px);
+  overflow: hidden;
+}
+
+#series-favoritas .contenedor-series {
+  height: 100%;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.series-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, auto));
+  justify-content: center;
+  gap: 20px;
+  padding: 40px 20px;
+}
+
+.series-grid img {
+  width: auto;
+  height: 70vh;
+  object-fit: contain;
+}
+
+.series-credito {
+  text-align: center;
+  color: white;
+  margin-top: 20px;
+  font-size: 0.9rem;
+  position: relative;
+  bottom: 0;
+}
+
+/* ----------------------- BARRA ----------------------- */
+.barra {
+  display: none;
+}

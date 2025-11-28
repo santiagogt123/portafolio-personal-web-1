@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- ESTILOS -->
+    <link rel="stylesheet" href="estilos/body.css" />
+    <link rel="stylesheet" href="estilos/footer.css" />
+    <link rel="stylesheet" href="estilos/barra.css" />
+    <link rel="stylesheet" href="estilos/style.css" />
+    <link rel="stylesheet" href="estilos/pantalla.css" />
+    <link rel="stylesheet" href="estilos/series.css" />
+    <link rel="stylesheet" href="estilos/contacto.css"/>
+    <link rel="stylesheet" href="estilos/Habilidades.css"/>
+    <link rel="stylesheet" href="estilos/acerca.css"/>
+    <link rel="stylesheet" href="estilos/inicio.css"/>
+
+    <title>Portafolio de Busy</title>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <div class="logo-title">
+                <img src="imagenes/busy.jpeg" alt="Logo" class="logo" />
+                <h1>Portafolio personal de Busy</h1>
+            </div>
+
+            <ul class="nav-menu">
+                <li><a href="#" data-section="acerca">Acerca de mí</a></li>
+                <li><a href="#" data-section="habilidades">Habilidades</a></li>
+                <li><a href="#" data-section="contacto">Contacto</a></li>
+                <li><a href="#" data-section="series">Series favoritas</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- BOTÓN MODO OSCURO -->
+    <button id="modo-oscuro-toggle" aria-label="Cambiar tema">
+        <svg id="icono-modo" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M12 3a9 9 0 0 0 0 18 9 9 0 0 0 0-18zm0 16a7 7 0 0 1 0-14c.26 0 .52.02.78.05A9 9 0 0 0 12 21z"/>
+        </svg>
+    </button>
+
+    <!-- BOTÓN VOLVER -->
+    <button id="btn-volver-inicio" title="Volver al inicio" aria-label="Volver al inicio">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="white" viewBox="0 0 24 24">
+            <path d="M15 6l-6 6 6 6"/>
+        </svg>
+    </button>
+
+    <main>
+
+        <!-- INICIO -->
+        <section id="inicio" class="inicio-artistico active">
+            <div class="inicio-art-overlay"></div>
+
+            <div class="marca-agua" aria-hidden="true">B</div>
+
+            <div class="inicio-inner">
+                <h1 class="inicio-titulo">Bienvenido a mi portafolio</h1>
+                <p class="inicio-sub">Panadería • Pastelería • Cocina artesanal</p>
+
+                <blockquote class="inicio-frase">
+                    “La dedicación en la cocina no está en la receta, sino en para quién la preparás;
+                    un plato hecho para alguien siempre sabe distinto: sabe a intención.”
+                </blockquote>
+
+                <p class="inicio-texto">
+                    Trabajo la cocina como un oficio de paciencia y detalle: exploro fermentaciones, texturas
+                    y presentaciones que cuentan historias. Aquí verás proceso, técnica y pequeñas piezas de
+                    mi trabajo culinario.
+                </p>
+
+                <a class="inicio-cta" href="#" data-section="acerca">Explorar mi trabajo →</a>
+            </div>
+        </section>
+
+        <!-- ACERCA -->
+        <section id="acerca" class="seccion-acerca">
+
+            <div class="acerca-container">
+                <div class="acerca-imagen">
+                    <img src="imagenes/perfil-cocina.jpg" alt="Foto de Busy">
+                </div>
+
+                <div class="acerca-texto">
+                    <h2>Acerca de mí</h2>
+                    <p>
+                        Soy Busy, estudiante de cocina enfocado en la panadería y la pastelería artesanal...
+                    </p>
+                    <p>
+                        Me apasiona estudiar procesos culinarios, técnicas tradicionales y la fotografía gastronómica.
+                    </p>
+                </div>
+            </div>
+
+            <h3 class="subtitulo-acerca">Mis hobbies e intereses</h3>
+
+            <div class="tarjetas-acerca">
+                <div class="tarjeta"><span>📚</span> Recetas y técnicas culinarias</div>
+                <div class="tarjeta"><span>🎵</span> Música mientras cocino</div>
+                <div class="tarjeta"><span>✈️</span> Gastronomías del mundo</div>
+                <div class="tarjeta"><span>🏃‍♂️</span> Vida saludable</div>
+                <div class="tarjeta"><span>🎨</span> Presentación de platos</div>
+                <div class="tarjeta"><span>💡</span> Nuevas recetas y técnicas</div>
+                <div class="tarjeta"><span>📸</span> Fotografía gastronómica</div>
+            </div>
+
+            <h3 class="subtitulo-acerca">Ejemplos de mis hobbies</h3>
+
+            <div class="galeria-hobbies">
+                <div class="item-hobby" style="background-image: url('imagenes/libros.jpg');">Libros de recetas</div>
+                <div class="item-hobby" style="background-image: url('imagenes/musica.jpg');">Música mientras cocino</div>
+                <div class="item-hobby" style="background-image: url('imagenes/viajes.jpg');">Gastronomías locales</div>
+                <div class="item-hobby" style="background-image: url('imagenes/deporte.jpg');">Vida saludable</div>
+                <div class="item-hobby" style="background-image: url('imagenes/foto.jpg');">Fotografía gastronómica</div>
+                <div class="item-hobby" style="background-image: url('imagenes/experimentar.jpg');">Experimentar en cocina</div>
+            </div>
+        </section>
+
+        <!-- HABILIDADES -->
+        <section id="habilidades">
+            <div class="habilidades-contenedor">
+
+                <div class="intro-habilidades">
+                    <h2 class="titulo-seccion">Mis especialidades</h2>
+                    <p class="descripcion">
+                        Habilidades en panadería, pastelería y pastas artesanales...
+                    </p>
+                </div>
+
+                <!-- PANADERÍA -->
+                <div class="categoria">
+                    <h3>Panadería</h3>
+                    <div class="grid-habilidades">
+                        <div class="tarjeta fade-up">
+                            <div class="img-box" style="background-image: url('imagenes/panTrenzado.jpg')"></div>
+                            <div class="info">
+                                <h4>Pan trenzado</h4>
+                                <p>Pan judío preparado artesanalmente...</p>
+                            </div>
+                        </div>
+
+                        <div class="tarjeta fade-up">
+                            <div class="img-box" style="background-image: url('imagenes/StreuselLevado.jpg')"></div>
+                            <div class="info">
+                                <h4>Streusel Levado</h4>
+                                <p>Masa fermentada con streusel arenoso...</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PASTAS -->
+                <div class="categoria">
+                    <h3>Pastas</h3>
+                    <div class="grid-habilidades">
+
+                        <div class="tarjeta fade-up">
+                            <div class="img-box" style="background-image: url('imagenes/GnocchiDiSémolaAllaRomana.jpg')"></div>
+                            <div class="info">
+                                <h4>Gnocchi Di Sémola Alla Romana</h4>
+                                <p>Gnocchi horneados, firmes y suaves...</p>
+                            </div>
+                        </div>
+
+                        <div class="tarjeta fade-up">
+                            <div class="img-box" style="background-image: url('imagenes/CrepesEspinacaYChampignons.jpg')"></div>
+                            <div class="info">
+                                <h4>Crepes Espinaca y Champignons</h4>
+                                <p>Crepe flexible con relleno vegetal...</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- REPOSTERÍA -->
+                <div class="categoria">
+                    <h3>Repostería</h3>
+                    <div class="grid-habilidades">
+
+                        <div class="tarjeta fade-up">
+                            <div class="img-box" style="background-image: url('imagenes/PanLeche.jpg')"></div>
+                            <div class="info">
+                                <h4>Pan de leche</h4>
+                                <p>Masa suave con terminación crocante...</p>
+                            </div>
+                        </div>
+
+                        <div class="tarjeta fade-up">
+                            <div class="img-box" style="background-image: url('imagenes/Stollen.jpg')"></div>
+                            <div class="info">
+                                <h4>Stollen</h4>
+                                <p>Hojaldre liviano con manteca...</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CONTACTO -->
+        <section id="contacto" class="contacto">
+            <h2>Contacto</h2>
+            <p>Podés escribirme completando el formulario o a través de mis redes.</p>
+
+            <form id="form-contacto">
+                <div class="form-group">
+                    <label for="nombre">Nombre</label>
+                    <input type="text" id="nombre" name="nombre" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="apellido">Apellido</label>
+                    <input type="text" id="apellido" name="apellido" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Correo electrónico</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="telefono">Teléfono</label>
+                    <input type="tel" id="telefono" name="telefono">
+                </div>
+
+                <button type="submit" class="btn-enviar">Enviar mensaje</button>
+            </form>
+
+            <div id="popup" class="popup oculto">
+                <div class="popup-content">
+                    <h3>✅ ¡Mensaje enviado con éxito!</h3>
+                    <p>Gracias por contactarme, te responderé pronto.</p>
+                    <button id="cerrar-popup">Cerrar</button>
+                </div>
+            </div>
+
+            <div class="mis-datos">
+                <h3>Mi información</h3>
+                <p><strong>Nombre:</strong> Gonzalez Torrijos Santiago</p>
+                <p><strong>Email:</strong> elpekebusy5@gmail.com</p>
+                <p><strong>Teléfono:</strong> +54 9 11 3233 7103</p>
+                <p><strong>Ubicación:</strong> Buenos Aires, Argentina</p>
+            </div>
+        </section>
+
+        <!-- SERIES -->
+        <section id="series">
+            <div id="cajapadre">
+                <div class="poster"></div>
+                <div class="poster"></div>
+                <div class="poster"></div>
+                <div class="poster"></div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- JS -->
+    <script src="scripts/botones.js"></script>
+
+    <footer>
+        <p>© 2025 Busy - Todos los derechos reservados</p>
+    </footer>
+
+</body>
+</html>

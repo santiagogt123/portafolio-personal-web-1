@@ -1,0 +1,110 @@
+/* ===========================
+   CONTENEDOR PRINCIPAL
+   =========================== */
+
+.seccion-acerca {
+  width: 100%;
+  padding: 50px 10%;
+}
+
+/* layout texto + imagen */
+.acerca-container {
+  display: flex;
+  gap: 40px;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+/* IMAGEN */
+.acerca-imagen img {
+  width: 380px;
+  height: 380px;
+  object-fit: cover;
+  border-radius: 15px;
+  box-shadow: 0 0 15px rgba(0,0,0,0.4);
+}
+
+/* TEXTO */
+.acerca-texto h2 {
+  font-size: 2.4rem;
+  margin-bottom: 15px;
+  color: #d4a373;
+}
+
+.acerca-texto p {
+  background: rgba(212, 163, 115, 0.12);
+  padding: 15px 20px;
+  border-left: 4px solid #d4a373;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  line-height: 1.7;
+}
+
+/* DARK MODE COMPATIBLE */
+body.dark-mode .acerca-texto p {
+  background: rgba(212, 163, 115, 0.25);
+}
+
+
+/* ===========================
+   TARJETAS DE INTERESES
+   =========================== */
+
+.subtitulo-acerca {
+  margin-top: 30px;
+  font-size: 1.7rem;
+  color: #d4a373;
+}
+
+.tarjetas-acerca {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+  margin: 25px 0 40px;
+}
+
+.tarjeta {
+  padding: 15px;
+  background: rgba(100, 100, 100, 0.15);
+  border-radius: 12px;
+  font-size: 1.1rem;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  border: 1px solid rgba(255,255,255,0.1);
+}
+
+body.dark-mode .tarjeta {
+  background: rgba(255,255,255,0.08);
+}
+
+
+/* ===========================
+   GALERÍA HERMOSA
+   =========================== */
+
+.galeria-hobbies {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.item-hobby {
+  height: 200px;
+  border-radius: 15px;
+  display: flex;
+  align-items: flex-end;
+  padding: 15px;
+  color: white;
+  font-weight: bold;
+  background-size: cover;
+  background-position: center;
+  box-shadow: 0 0 15px rgba(0,0,0,0.5);
+  transition: transform .3s ease;
+}
+
+.item-hobby:hover {
+  transform: scale(1.03);
+}
+

@@ -1,0 +1,171 @@
+/* ================================
+   SECCIÓN INICIO - DISEÑO NUEVO
+================================ */
+
+.inicio-artistico {
+  position: relative;
+  min-height: 100vh;
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 2rem;
+  box-sizing: border-box;
+
+  /* Fondo degradado claro (modo claro) */
+  background: linear-gradient(135deg, #faf9f6, #e8ecf9);
+}
+
+/* Fondo para modo oscuro */
+body.dark-mode .inicio-artistico {
+  background: linear-gradient(135deg, #0c101a, #1a2336);
+}
+
+/* ------------------------------
+   Overlay artístico suave
+------------------------------ */
+.inicio-art-overlay {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at 30% 20%, #ffffff60, transparent 70%);
+  pointer-events: none;
+}
+
+body.dark-mode .inicio-art-overlay {
+  background: radial-gradient(circle at 70% 80%, #ffffff20, transparent 70%);
+}
+
+/* ------------------------------
+   Marca de agua gigante (B)
+------------------------------ */
+.marca-agua {
+  position: absolute;
+  font-size: 40vw;
+  font-weight: 800;
+  opacity: 0.07;
+  line-height: 1;
+  user-select: none;
+  pointer-events: none;
+  color: #000;
+  z-index: 0;
+}
+
+body.dark-mode .marca-agua {
+  color: #fff;
+  opacity: 0.09;
+}
+
+/* ------------------------------
+   Contenido principal
+------------------------------ */
+.inicio-inner {
+  max-width: 800px;
+  text-align: center;
+  z-index: 2;
+  position: relative;
+}
+
+/* ------------------------------
+   TITULO
+------------------------------ */
+.inicio-titulo {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  color: #222;
+}
+
+body.dark-mode .inicio-titulo {
+  color: #f1f1f1;
+}
+
+/* ------------------------------
+   Subtítulo pequeño
+------------------------------ */
+.inicio-sub {
+  font-size: 1.2rem;
+  font-weight: 500;
+  letter-spacing: 1px;
+  margin-bottom: 1.5rem;
+  color: #444;
+}
+
+body.dark-mode .inicio-sub {
+  color: #cfcfcf;
+}
+
+/* ------------------------------
+   Frase artística
+------------------------------ */
+.inicio-frase {
+  font-size: 1.3rem;
+  font-style: italic;
+  line-height: 1.6;
+  margin: 1.5rem 0;
+  padding-left: 1rem;
+  border-left: 4px solid #d6b48f;
+  color: #333;
+}
+
+body.dark-mode .inicio-frase {
+  border-left-color: #e3c7a7;
+  color: #e6e6e6;
+}
+
+/* ------------------------------
+   Texto normal
+------------------------------ */
+.inicio-texto {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  color: #444;
+  margin-bottom: 2.5rem;
+}
+
+body.dark-mode .inicio-texto {
+  color: #d0d0d0;
+}
+
+/* ------------------------------
+   Botón CTA
+------------------------------ */
+.inicio-cta {
+  display: inline-block;
+  padding: 0.9rem 1.8rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 10px;
+  background: #d6b48f;
+  color: #fff;
+  text-decoration: none;
+  transition: 0.3s ease;
+  box-shadow: 0 5px 20px #00000020;
+}
+
+.inicio-cta:hover {
+  background: #c79a6a;
+  transform: translateY(-2px);
+}
+
+body.dark-mode .inicio-cta {
+  background: #e3c7a7;
+  box-shadow: 0 5px 20px #00000040;
+}
+
+body.dark-mode .inicio-cta:hover {
+  background: #d7b391;
+}
+
+/* ------------------------------
+   Responsivo
+------------------------------ */
+
+@media (max-width: 600px) {
+  .inicio-titulo {
+    font-size: 2.4rem;
+  }
+  .inicio-frase {
+    font-size: 1.15rem;
+  }
+}

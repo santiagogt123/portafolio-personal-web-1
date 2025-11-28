@@ -1,0 +1,23 @@
+/* ----------------------------------------
+Footer con fondo semitransparente
+---------------------------------------- */
+footer {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  text-align: center;
+  padding: 0.5px 0;
+  border-top: 2px solid var(--accent-color);
+}
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1; /* ocupa todo el espacio restante antes del footer */
+}
